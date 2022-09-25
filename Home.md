@@ -12,5 +12,5 @@ Learn more about [prerequisites to get started](wiki/Prerequisites-to-get-starte
 <strike>## 🤝 [Contributions](contributions)
 Some information if you want to contribute to this project.
 
-<strike>## ⛔ [Limitations](limitations)
+## ⛔ [Limitations](limitations)
 This page shows in which situations Better Access PivotTable cannot be used.
