@@ -6,7 +6,7 @@ Visit the [documentation](wiki/documentation) to learn more about the available 
 <strike>## 🔗 [Useful links](wiki/useful-links)
 Some [useful links](wiki/useful-links) to learn more about pivottable.js or the webbrowser control.
 
-<strike>## ⚙ [Prerequisites](wiki/Prerequisites-to-get-started)
+## ⚙ [Prerequisites](wiki/Prerequisites-to-get-started)
 Learn more about [prerequisites to get started](wiki/Prerequisites-to-get-started).
 
 <strike>## 🤝 [Contributions](contributions)
