@@ -9,7 +9,7 @@ Some [useful links](wiki/useful-links) to learn more about pivottable.js or the 
 ## ⚙ [Prerequisites](wiki/Prerequisites-to-get-started)
 Learn more about [prerequisites to get started](wiki/Prerequisites-to-get-started).
 
-<strike>## 🤝 [Contributions](contributions)
+## 🤝 [Contributions](contributions)
 Some information if you want to contribute to this project.
 
 ## ⛔ [Limitations](limitations)
