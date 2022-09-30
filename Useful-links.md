@@ -1,0 +1,11 @@
+# Web browser control
+* Microsoft documentation WebBrowserControl object (Access):
+  * https://docs.microsoft.com/en-us/office/vba/api/access.webbrowsercontrol
+* Everything You Never Wanted to Know About the Access WebBrowser Control:
+  * https://www.devhut.net/2019/10/18/everything-you-never-wanted-to-know-about-the-access-webbrowser-control/
+* Mark of the web
+  * https://docs.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/ms537628(v=vs.85)
+
+# Pivottable.js
+* Homepage of JsBarcode:
+  * [https://github.com/nicolaskruchten/pivottable](https://github.com/lindell/JsBarcode)
