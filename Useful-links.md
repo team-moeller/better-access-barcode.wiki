@@ -11,3 +11,7 @@
   * https://github.com/lindell/JsBarcode
 * All Options
   * https://github.com/lindell/JsBarcode/wiki/Options
+* Demo Barcode Generator
+  * https://lindell.me/JsBarcode/generator/
+* Simple Setup
+  * https://github.com/lindell/JsBarcode/wiki/Browser-Setup
