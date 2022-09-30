@@ -3,7 +3,7 @@ Welcome to the Better Access Barcode wiki!
 <strike>## 📜 [Documentation](wiki/documentation)
 Visit the [documentation](wiki/documentation) to learn more about the available properties.
 
-<strike>## 🔗 [Useful links](wiki/useful-links)
+## 🔗 [Useful links](wiki/useful-links)
 Some [useful links](wiki/useful-links) to learn more about pivottable.js or the webbrowser control.
 
 ## ⚙ [Prerequisites](wiki/Prerequisites-to-get-started)
