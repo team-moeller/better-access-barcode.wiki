@@ -8,4 +8,6 @@
 
 # Pivottable.js
 * Homepage of JsBarcode:
-  * [https://github.com/nicolaskruchten/pivottable](https://github.com/lindell/JsBarcode)
+  * https://github.com/lindell/JsBarcode
+* All Options
+  * https://github.com/lindell/JsBarcode/wiki/Options
