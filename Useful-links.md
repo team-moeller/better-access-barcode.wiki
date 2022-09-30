@@ -6,7 +6,7 @@
 * Mark of the web
   * https://docs.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/ms537628(v=vs.85)
 
-# Pivottable.js
+# JsBarcode
 * Homepage of JsBarcode:
   * https://github.com/lindell/JsBarcode
 * All Options
