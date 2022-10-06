@@ -4,7 +4,7 @@ Welcome to the Better Access Barcode wiki!
 Visit the [documentation](wiki/documentation) to learn more about the available properties.
 
 ## 🔗 [Useful links](wiki/useful-links)
-Some [useful links](wiki/useful-links) to learn more about pivottable.js or the webbrowser control.
+Some [useful links](wiki/useful-links) to learn more about JsBarcode or the webbrowser control.
 
 ## ⚙ [Prerequisites](wiki/Prerequisites-to-get-started)
 Learn more about [prerequisites to get started](wiki/Prerequisites-to-get-started).
