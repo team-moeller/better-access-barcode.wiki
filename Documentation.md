@@ -8,15 +8,48 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [ShowBarcode](#ShowBarcode)
 
 ## Properties
-* [JsBarcodeSource](#JsBarcodeSource)
 * [JsBarcodeCDN](#JsBarcodeCDN)
-* [JsBarcodePathFilename](JsBarcodePathFilename)
+* [JsBarcodePathFilename](#JsBarcodePathFilename)
+* [JsBarcodeSource](#JsBarcodeSource)
 <br>
 
 ## Detailed description
 The following sections contain a detailed description of the methods and properties.
 <br>
 <br>
+
+
+## JsBarcodeCDN
+
+### Description:
+With this property you pass the url of the cdn of JsBarcode.js.
+
+### Default value:
+https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js
+
+### Sample code:
+```vba
+myBarcode.JsBarcodeCDN = "https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"
+```
+### Related to:
+[JsBarcodeSource](#JsBarcodeSource), [JsBarcodePathFilename](#JsBarcodePathFilename)
+
+
+## JsBarcodePathFilename
+
+### Description:
+With this property you pass the path to the JsBarcode.js file.
+
+### Default value:
+CurrentProject.Path & "\JsBarcode.all.min.js"
+
+### Sample code:
+```vba
+myBarcode.JsBarcodePathFilename.PathFilename = CurrentProject.Path & "\Chart.min.js"
+```
+### Related to:
+[JsBarcodeSource](#JsBarcodeSource), [JsBarcodeCDN](#JsBarcodeCDN)
+
 
 ## JsBarcodeSource
 
@@ -42,17 +75,15 @@ myBarcode.JsBarcodeSource = bcScriptSource.CDN
 ### Related to:
 [JsBarcodeSource](#JsBarcodeSource), [JsBarcodeCDN](#JsBarcodeCDN)
 
-## JsBarcodeCDN
+## ShowBarcode
 
 ### Description:
-With this property you pass the url of the cdn of JsBarcode.js.
-
-### Default value:
-https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js
+Calling this method creates the barcode and displays it in the webbrowser control.
 
 ### Sample code:
 ```vba
-myBarcode.JsBarcodeCDN = "https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"
+myBarcode.CreateChart
 ```
+
 ### Related to:
-[JsBarcodeSource](#JsBarcodeSource), [JsBarcodePathFilename](#JsBarcodePathFilename)
+-- 
