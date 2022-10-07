@@ -10,6 +10,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 ## Properties
 * [Control](#Control)
 * [Data](#Data)
+* [Format](#Format)
 * [JsBarcodeCDN](#JsBarcodeCDN)
 * [JsBarcodePathFilename](#JsBarcodePathFilename)
 * [JsBarcodeSource](#JsBarcodeSource)
@@ -53,6 +54,44 @@ myBarcode.Data = "123456"
 
 ### Related to:
 --
+
+
+## Format
+
+### Description:
+With this property you pass the format of the barcode to be generated.
+
+Possible values are:
+
+- CODE128A
+- CODE128B
+- CODE128C
+- EAN13
+- UPC
+- EAN8
+- EAN5
+- EAN2
+- CODE39
+- ITF14
+- MSI
+- MSI10
+- MSI11
+- MSI1010
+- MSI1110
+- pharmacode
+- codabar
+
+### Default value:
+CODE128
+
+### Sample code:
+```vba
+myBarcode.Format= bcFormat.CODE128A
+```
+
+### Related to:
+--
+
 
 ## JsBarcodeCDN
 
