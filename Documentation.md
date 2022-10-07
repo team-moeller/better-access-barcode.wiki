@@ -42,3 +42,17 @@ myBarcode.JsBarcodeSource = bcScriptSource.CDN
 ### Related to:
 [JsBarcodeSource](#JsBarcodeSource), [JsBarcodeCDN](#JsBarcodeCDN)
 
+## JsBarcodeCDN
+
+### Description:
+With this property you pass the url of the cdn of JsBarcode.js.
+
+### Default value:
+https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js
+
+### Sample code:
+```vba
+myBarcode.JsBarcodeCDN = "https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"
+```
+### Related to:
+[JsBarcodeSource](#JsBarcodeSource), [JsBarcodePathFilename](#JsBarcodePathFilename)
