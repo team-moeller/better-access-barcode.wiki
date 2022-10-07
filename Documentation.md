@@ -8,6 +8,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [ShowBarcode](#ShowBarcode)
 
 ## Properties
+* [Control](#Control)
 * [JsBarcodeCDN](#JsBarcodeCDN)
 * [JsBarcodePathFilename](#JsBarcodePathFilename)
 * [JsBarcodeSource](#JsBarcodeSource)
@@ -18,6 +19,23 @@ The following sections contain a detailed description of the methods and propert
 <br>
 <br>
 
+## Control
+
+### Description:
+This property is write only.
+
+This property accepts an object and assigns that control to the property.
+
+### Default value:
+--
+
+### Sample code:
+```vba
+Set myBarcode.Control = Me.ctlWebbrowser
+```
+
+### Related to:
+--
 
 ## JsBarcodeCDN
 
