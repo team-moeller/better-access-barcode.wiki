@@ -1,6 +1,6 @@
 Welcome to the Better Access Barcode wiki!
 
-<strike>## 📜 [Documentation](wiki/documentation)
+## 📜 [Documentation](wiki/documentation)
 Visit the [documentation](wiki/documentation) to learn more about the available properties.
 
 ## 🔗 [Useful links](wiki/useful-links)
