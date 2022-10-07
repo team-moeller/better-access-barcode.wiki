@@ -9,6 +9,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 
 ## Properties
 * [Control](#Control)
+* [Data](#Data)
 * [JsBarcodeCDN](#JsBarcodeCDN)
 * [JsBarcodePathFilename](#JsBarcodePathFilename)
 * [JsBarcodeSource](#JsBarcodeSource)
@@ -32,6 +33,22 @@ This property accepts an object and assigns that control to the property.
 ### Sample code:
 ```vba
 Set myBarcode.Control = Me.ctlWebbrowser
+```
+
+### Related to:
+--
+
+## Data
+
+### Description:
+With this property you pass the value, which should be generated as a barcode.
+
+### Default value:
+--
+
+### Sample code:
+```vba
+myBarcode.Data = "123456"
 ```
 
 ### Related to:
