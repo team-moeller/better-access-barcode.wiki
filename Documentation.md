@@ -18,7 +18,7 @@ The following sections contain a detailed description of the methods and propert
 <br>
 <br>
 
-## Duration
+## JsBarcodeSource
 
 ### Description:
 With this property you can specify where the chart.js file is located.
