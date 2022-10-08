@@ -17,6 +17,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [JsBarcodeCDN](#JsBarcodeCDN)
 * [JsBarcodePathFilename](#JsBarcodePathFilename)
 * [JsBarcodeSource](#JsBarcodeSource)
+* [LineColor](#LineColor)
 <br>
 
 ## Detailed description
@@ -45,7 +46,7 @@ myBarcode.Background= "#ffffff"
 ```
 
 ### Related to:
---
+[LineColor](#LineColor)
 
 
 ## BarWidth
@@ -62,7 +63,7 @@ myBarcode.BarWidth = 2
 ```
 
 ### Related to:
---
+[Height](#Height)
 
 
 ## Control
@@ -151,7 +152,7 @@ myBarcode.Height= 100
 ```
 
 ### Related to:
---
+[BarWidth](#BarWidth)
 
 
 ## JsBarcodeCDN
@@ -222,3 +223,26 @@ myBarcode.CreateChart
 
 ### Related to:
 -- 
+
+## LineColor
+
+### Description:
+With this property you can specify the line color of the barcode.
+
+You can specify the line color in four ways:
+
+- rgba-code: rgba(77,22,66,0.5)
+- rgb-code: rgb(128,255,73)
+- hex-code: #FF77A1
+- color name: green
+
+### Default value:
+#000000
+
+### Sample code:
+```vba
+myBarcode.LineColor= "#000000"
+```
+
+### Related to:
+[Background](#Background)
