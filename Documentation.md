@@ -12,6 +12,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [Control](#Control)
 * [Data](#Data)
 * [Format](#Format)
+* [Height](#Height)
 * [JsBarcodeCDN](#JsBarcodeCDN)
 * [JsBarcodePathFilename](#JsBarcodePathFilename)
 * [JsBarcodeSource](#JsBarcodeSource)
@@ -105,6 +106,23 @@ CODE128
 ### Sample code:
 ```vba
 myBarcode.Format= bcFormat.CODE128A
+```
+
+### Related to:
+--
+
+
+## Height
+
+### Description:
+With this property you can specify the height of the barcode.
+
+### Default value:
+100
+
+### Sample code:
+```vba
+myBarcode.Height= 100
 ```
 
 ### Related to:
