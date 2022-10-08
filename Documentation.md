@@ -8,6 +8,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [ShowBarcode](#ShowBarcode)
 
 ## Properties
+* [Background](#Background)
 * [BarWidth](#BarWidth)
 * [Control](#Control)
 * [Data](#Data)
@@ -22,6 +23,30 @@ This class contains methods and properties corresponding to the class "cls_Bette
 The following sections contain a detailed description of the methods and properties.
 <br>
 <br>
+
+## Background
+
+### Description:
+With this property you can specify the background color of the barcode.
+
+You can specify the background color in four ways:
+
+- rgba-code: rgba(77,22,66,0.5)
+- rgb-code: rgb(128,255,73)
+- hex-code: #FF77A1
+- color name: green
+
+### Default value:
+#ffffff
+
+### Sample code:
+```vba
+myBarcode.Background= "#ffffff"
+```
+
+### Related to:
+--
+
 
 ## BarWidth
 
