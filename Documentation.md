@@ -8,6 +8,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [ShowBarcode](#ShowBarcode)
 
 ## Properties
+* [BarWidth](#BarWidth)
 * [Control](#Control)
 * [Data](#Data)
 * [Format](#Format)
@@ -20,6 +21,23 @@ This class contains methods and properties corresponding to the class "cls_Bette
 The following sections contain a detailed description of the methods and properties.
 <br>
 <br>
+
+## BarWidth
+
+### Description:
+With this property you can specify the width of a single bar.
+
+### Default value:
+2
+
+### Sample code:
+```vba
+myBarcode.BarWidth = 2
+```
+
+### Related to:
+--
+
 
 ## Control
 
