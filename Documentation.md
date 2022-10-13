@@ -18,6 +18,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [JsBarcodePathFilename](#JsBarcodePathFilename)
 * [JsBarcodeSource](#JsBarcodeSource)
 * [LineColor](#LineColor)
+* [Margin](#Margin)
 <br>
 
 ## Detailed description
@@ -246,3 +247,19 @@ myBarcode.LineColor= "#000000"
 
 ### Related to:
 [Background](#Background)
+
+## Margin
+
+### Description:
+With this property you can set the space margin around the barcode.
+
+### Default value:
+10
+
+### Sample code:
+```vba
+myBarcode.Margin = 10
+```
+
+### Related to:
+--
