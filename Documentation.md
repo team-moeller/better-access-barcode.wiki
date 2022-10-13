@@ -24,6 +24,9 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [JsBarcodeSource](#JsBarcodeSource)
 * [LineColor](#LineColor)
 * [Margin](#Margin)
+* [TextAlign](#TextAlign)
+* [TextMargin](#TextMargin)
+* [TextPosition](#TextPosition)
 <br>
 
 ## Detailed description
@@ -121,7 +124,7 @@ myBarcode.DisplayValue = True
 ```
 
 ### Related to:
-[Data](#Data)
+[Data](#Data), [TextAlign](#TextAlign)
 
 
 ## Font
@@ -353,3 +356,24 @@ myBarcode.Margin = 10
 
 ### Related to:
 --
+
+## TextAlign
+
+### Description:
+With this property you can set the horizontal alignment of the text.
+
+Posible values are:
+- taLeft
+- taCenter
+- taRight
+
+### Default value:
+bcTextAlign.taCenter
+
+### Sample code:
+```vba
+myBarcode.TextAlign = bcTextAlign.taCenter
+```
+
+### Related to:
+[DisplayValue](#DisplayValue)
