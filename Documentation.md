@@ -14,6 +14,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [Data](#Data)
 * [DisplayValue](#DisplayValue)
 * [Font](#Font)
+* [FontSize](#FontSize)
 * [Format](#Format)
 * [Height](#Height)
 * [IsBold](#IsBold)
@@ -137,7 +138,24 @@ myBarcode.Font = "Monospace"
 ```
 
 ### Related to:
-[IsBold](#IsBold), [IsItalic](#IsItalic)
+[FontSize](#FontSize), [IsBold](#IsBold), [IsItalic](#IsItalic)
+
+
+## FontSize
+
+### Description:
+With this property you can define the fontsize used for the text in the generated barcode.
+
+### Default value:
+12
+
+### Sample code:
+```vba
+myBarcode.FontSize = 12
+```
+
+### Related to:
+[Font](#Font), [IsBold](#IsBold), [IsItalic](#IsItalic)
 
 
 ## Format
@@ -208,7 +226,7 @@ myBarcode.IsBold = True
 ```
 
 ### Related to:
-[Font](#Font), [IsItalic](#IsItalic)
+[Font](#Font), [FontSize](#FontSize), [IsItalic](#IsItalic)
 
 
 ## IsItalic
@@ -225,7 +243,7 @@ myBarcode.IsItalic = True
 ```
 
 ### Related to:
-[Font](#Font), [IsBold](#IsBold)
+[Font](#Font), [FontSize](#FontSize), [IsBold](#IsBold)
 
 
 ## JsBarcodeCDN
