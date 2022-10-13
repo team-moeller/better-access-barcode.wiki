@@ -13,6 +13,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [Control](#Control)
 * [Data](#Data)
 * [DisplayValue](#DisplayValue)
+* [Font](#Font)
 * [Format](#Format)
 * [Height](#Height)
 * [JsBarcodeCDN](#JsBarcodeCDN)
@@ -97,6 +98,23 @@ With this property you pass the value, which should be generated as a barcode.
 ### Sample code:
 ```vba
 myBarcode.Data = "123456"
+```
+
+### Related to:
+[DisplayValue](#DisplayValue)
+
+
+## Font
+
+### Description:
+With this property you can define the font used for the text in the generated barcode.
+
+### Default value:
+Monospace
+
+### Sample code:
+```vba
+myBarcode.Font = "Monospace"
 ```
 
 ### Related to:
