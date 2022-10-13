@@ -124,7 +124,7 @@ myBarcode.DisplayValue = True
 ```
 
 ### Related to:
-[Data](#Data), [TextAlign](#TextAlign)
+[Data](#Data), [TextAlign](#TextAlign), [TextPosition](#TextPosition)
 
 
 ## Font
@@ -376,4 +376,25 @@ myBarcode.TextAlign = bcTextAlign.taCenter
 ```
 
 ### Related to:
-[DisplayValue](#DisplayValue)
+[DisplayValue](#DisplayValue), [TextPosition](#TextPosition)
+
+
+## TextPosition
+
+### Description:
+With this property you can set the vertical position of the text.
+
+Posible values are:
+- tpBottom
+- tpTop
+
+### Default value:
+bcTextPosition.tpBottom
+
+### Sample code:
+```vba
+myBarcode.TextPosition = bcTextPosition.tpBottom
+```
+
+### Related to:
+[DisplayValue](#DisplayValue), [TextAlign](#TextAlign)
