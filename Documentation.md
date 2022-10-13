@@ -12,6 +12,7 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [BarWidth](#BarWidth)
 * [Control](#Control)
 * [Data](#Data)
+* [DisplayValue](#DisplayValue)
 * [Format](#Format)
 * [Height](#Height)
 * [JsBarcodeCDN](#JsBarcodeCDN)
@@ -99,7 +100,24 @@ myBarcode.Data = "123456"
 ```
 
 ### Related to:
---
+[DisplayValue](#DisplayValue)
+
+
+## DisplayValue
+
+### Description:
+With this property you can specify, if the value of the barcode should be shown an text.
+
+### Default value:
+True
+
+### Sample code:
+```vba
+myBarcode.DisplayValue = True
+```
+
+### Related to:
+[Data](#Data)
 
 
 ## Format
