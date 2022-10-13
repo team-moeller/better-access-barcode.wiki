@@ -124,7 +124,7 @@ myBarcode.DisplayValue = True
 ```
 
 ### Related to:
-[Data](#Data), [TextAlign](#TextAlign), [TextPosition](#TextPosition)
+[Data](#Data), [TextAlign](#TextAlign), [TextMargin](#TextMargin), [TextPosition](#TextPosition)
 
 
 ## Font
@@ -376,7 +376,24 @@ myBarcode.TextAlign = bcTextAlign.taCenter
 ```
 
 ### Related to:
-[DisplayValue](#DisplayValue), [TextPosition](#TextPosition)
+[DisplayValue](#DisplayValue), [TextMargin](#TextMargin), [TextPosition](#TextPosition)
+
+
+## TextMargin
+
+### Description:
+With this property you can set the space between the barcode and the text.
+
+### Default value:
+10
+
+### Sample code:
+```vba
+myBarcode.TextMargin = 10
+```
+
+### Related to:
+[DisplayValue](#DisplayValue), [TextAlign](#TextAlign), [TextPosition](#TextPosition)
 
 
 ## TextPosition
@@ -397,4 +414,4 @@ myBarcode.TextPosition = bcTextPosition.tpBottom
 ```
 
 ### Related to:
-[DisplayValue](#DisplayValue), [TextAlign](#TextAlign)
+[DisplayValue](#DisplayValue), [TextAlign](#TextAlign), [TextMargin](#TextMargin)
