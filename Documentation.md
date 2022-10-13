@@ -104,6 +104,23 @@ myBarcode.Data = "123456"
 [DisplayValue](#DisplayValue)
 
 
+## DisplayValue
+
+### Description:
+With this property you can specify, if the value of the barcode should be shown as text.
+
+### Default value:
+True
+
+### Sample code:
+```vba
+myBarcode.DisplayValue = True
+```
+
+### Related to:
+[Data](#Data)
+
+
 ## Font
 
 ### Description:
@@ -119,23 +136,6 @@ myBarcode.Font = "Monospace"
 
 ### Related to:
 [DisplayValue](#DisplayValue)
-
-
-## DisplayValue
-
-### Description:
-With this property you can specify, if the value of the barcode should be shown an text.
-
-### Default value:
-True
-
-### Sample code:
-```vba
-myBarcode.DisplayValue = True
-```
-
-### Related to:
-[Data](#Data)
 
 
 ## Format
@@ -218,7 +218,7 @@ CurrentProject.Path & "\JsBarcode.all.min.js"
 
 ### Sample code:
 ```vba
-myBarcode.JsBarcodePathFilename.PathFilename = CurrentProject.Path & "\Chart.min.js"
+myBarcode.JsBarcodePathFilename.PathFilename = CurrentProject.Path & "\JsBarcode.all.min.js"
 ```
 ### Related to:
 [JsBarcodeSource](#JsBarcodeSource), [JsBarcodeCDN](#JsBarcodeCDN)
