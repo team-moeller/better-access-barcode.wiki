@@ -16,6 +16,8 @@ This class contains methods and properties corresponding to the class "cls_Bette
 * [Font](#Font)
 * [Format](#Format)
 * [Height](#Height)
+* [IsBold](#IsBold)
+* [IsItalic](#IsItalic)
 * [JsBarcodeCDN](#JsBarcodeCDN)
 * [JsBarcodePathFilename](#JsBarcodePathFilename)
 * [JsBarcodeSource](#JsBarcodeSource)
@@ -135,7 +137,7 @@ myBarcode.Font = "Monospace"
 ```
 
 ### Related to:
-[DisplayValue](#DisplayValue)
+[IsBold](#IsBold), [IsItalic](#IsItalic)
 
 
 ## Format
@@ -190,6 +192,40 @@ myBarcode.Height= 100
 
 ### Related to:
 [BarWidth](#BarWidth)
+
+
+## IsBold
+
+### Description:
+With this property you can specify, if the text in the barcode is shown bold.
+
+### Default value:
+True
+
+### Sample code:
+```vba
+myBarcode.IsBold = True
+```
+
+### Related to:
+[Font](#Font), [IsItalic](#IsItalic)
+
+
+## IsItalic
+
+### Description:
+With this property you can specify, if the text in the barcode is shown italic.
+
+### Default value:
+True
+
+### Sample code:
+```vba
+myBarcode.IsItalic = True
+```
+
+### Related to:
+[Font](#Font), [IsBold](#IsBold)
 
 
 ## JsBarcodeCDN
